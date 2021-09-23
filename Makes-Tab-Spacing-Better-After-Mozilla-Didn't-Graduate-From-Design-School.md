@@ -37,7 +37,7 @@ The following snippets from [Improved Tab-Toolbar FF89 Proton+](https://www.redd
 <br />
 <br />
 
-### Full Spacing Code
+## Full Spacing Code
 ```CSS
 /*
 ╔════════════════════════════════════════════════[─]═[□]═[×]═╗
