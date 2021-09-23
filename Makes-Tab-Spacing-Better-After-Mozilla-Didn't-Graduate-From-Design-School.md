@@ -55,7 +55,7 @@ The following snippets from [Improved Tab-Toolbar FF89 Proton+](https://www.redd
         display: none !important;
     }
 
-    /* Adds Small Space Before First Tab*/
+    /* Adds Small Space Before First Tab */
     .tabbrowser-tab:first-child { padding-left: 4px !important; }
     #tabs-newtab-button, #TabsToolbar #new-tab-button { padding-right: 4px !important;}
 
