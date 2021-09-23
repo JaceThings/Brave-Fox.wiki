@@ -44,7 +44,10 @@ On By Default.*/
 }
 ```
 ![Before / After - Fix Brave's Stupid Padding](https://i.imgur.com/V3vBKHe.png)
-<br/>
+
+<br />
+<br />
+
 ## Full Code Snippet
 ```CSS
 /*
