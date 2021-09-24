@@ -8,8 +8,10 @@ This is a long one. Making tabs look exactly like brave is easy, the hard part i
 }
 ```
 
+
+
 ### Turn Off New Tab Icon? (This Is An Option For Keyboard Power Users?)
-```
+```CSS
 /*⚖️ OPTIONAL⚖️
     Turn Off New Tab Icon 
     Off By Default */
@@ -17,6 +19,49 @@ This is a long one. Making tabs look exactly like brave is easy, the hard part i
     display: none;
 }
 ```
+
+
+
+### Add Space Between New Tab Button & Last Tab
+```CSS
+/* Add Space Between New Tab Button & Last Tab */
+.toolbarbutton-1{
+    margin-left: 9px !important;
+}
+```
+****![Before / After - Space Between New Tab Button & Last Tab](https://i.imgur.com/ZD3nqzO.png)****
+
+
+
+### Remove Stupid Black Line Under ToolBar
+```CSS
+/* Remove Stupid Black Line Under ToolBar */
+:root {
+    --chrome-content-separator-color: none !important;
+}
+```
+
+
+
+### Tab Top Rounded Corners
+```CSS
+/* Set Value For Radius For Both Top Corners */
+#tabbrowser-tabs { 
+    --user-tab-rounding: 5px;
+}
+
+/* Adjust Tab Corner Shape */
+.tab-background {
+    border-radius: var(--user-tab-rounding) var(--user-tab-rounding) 0px 0px !important;
+    margin-block: 1px 0 !important;
+}
+```
+![Before / After - Tab Top Rounded Corners](https://i.imgur.com/a99Ouvm.png)
+
+
+
+
+
 
 
 
